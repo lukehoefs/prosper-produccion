@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-01",
-  "weekday": "martes",
-  "titleDate": "martes 1 dic",
+  "date": "2026-12-02",
+  "weekday": "miércoles",
+  "titleDate": "jueves 26 nov",
   "producedToday": 0,
   "machines": 0,
   "last7Total": 78010,
@@ -19,13 +19,9 @@
   "blanksUnits": 0,
   "blanksOrders": 0,
   "rejectPct": 0.89,
-  "capturedAt": "2026-12-01T07:02:19-08:00",
+  "capturedAt": "2026-12-02T06:54:25-08:00",
   "source": "live-digest",
   "byDay": [
-    {
-      "date": "2026-11-24",
-      "produced": 13224
-    },
     {
       "date": "2026-11-25",
       "produced": 4717
