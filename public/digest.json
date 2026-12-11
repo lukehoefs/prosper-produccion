@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-10",
-  "weekday": "jueves",
-  "titleDate": "jueves 10 dic",
+  "date": "2026-12-11",
+  "weekday": "viernes",
+  "titleDate": "viernes 11 dic",
   "producedToday": 0,
   "machines": 1,
   "last7Total": 78010,
@@ -19,7 +19,7 @@
   "blanksUnits": 0,
   "blanksOrders": 0,
   "rejectPct": 0.89,
-  "capturedAt": "2026-12-10T06:55:00-08:00",
+  "capturedAt": "2026-12-11T06:54:25-08:00",
   "source": "live-fallback",
   "byDay": []
 }
