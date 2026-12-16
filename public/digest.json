@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "weekday": "martes",
+  "date": "2026-12-16",
+  "weekday": "miércoles",
   "titleDate": "lunes 14 dic",
   "producedToday": 0,
   "machines": 1,
@@ -19,7 +19,7 @@
   "blanksUnits": 0,
   "blanksOrders": 0,
   "rejectPct": 0.89,
-  "capturedAt": "2026-12-15T06:54:03-08:00",
+  "capturedAt": "2026-12-16T06:52:58-08:00",
   "source": "live-digest",
   "byDay": []
 }
