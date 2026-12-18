@@ -21,5 +21,58 @@
   "rejectPct": 0.89,
   "capturedAt": "2026-12-18T06:50:03-08:00",
   "source": "live-digest",
-  "byDay": []
+  "byDay": [
+    {
+      "date": "2026-12-05",
+      "produced": 0
+    },
+    {
+      "date": "2026-12-06",
+      "produced": 0
+    },
+    {
+      "date": "2026-12-07",
+      "produced": 0
+    },
+    {
+      "date": "2026-12-08",
+      "produced": 0
+    },
+    {
+      "date": "2026-12-09",
+      "produced": 0
+    },
+    {
+      "date": "2026-12-10",
+      "produced": 0
+    },
+    {
+      "date": "2026-12-11",
+      "produced": 0
+    },
+    {
+      "date": "2026-12-12",
+      "produced": 0
+    },
+    {
+      "date": "2026-12-13",
+      "produced": 0
+    },
+    {
+      "date": "2026-12-14",
+      "produced": 0
+    },
+    {
+      "date": "2026-12-15",
+      "produced": 0
+    },
+    {
+      "date": "2026-12-16",
+      "produced": 0
+    },
+    {
+      "date": "2026-12-17",
+      "produced": 0
+    }
+  ]
 }
