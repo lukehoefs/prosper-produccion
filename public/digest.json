@@ -1,78 +1,25 @@
 {
-  "date": "2026-12-18",
-  "weekday": "viernes",
-  "titleDate": "viernes 18 dic",
+  "date": "2026-12-21",
+  "weekday": "lunes",
+  "titleDate": "lunes 21 dic",
   "producedToday": 0,
   "machines": 1,
-  "last7Total": 78010,
-  "last7Daily": 15602,
+  "last7Total": 0,
+  "last7Daily": 0,
   "onMachineUnits": 301,
   "onMachineJobs": 1,
   "readyUnits": 0,
   "readyJobs": 0,
   "dueTodayUnits": 0,
   "dueTodayOrders": 0,
-  "lateUnits": 20347,
-  "projection": 15602,
+  "lateUnits": 0,
+  "projection": 0,
   "next7Units": 0,
   "next7Orders": 0,
   "blanksUnits": 0,
   "blanksOrders": 0,
-  "rejectPct": 0.89,
-  "capturedAt": "2026-12-18T06:50:03-08:00",
-  "source": "live-digest",
-  "byDay": [
-    {
-      "date": "2026-12-05",
-      "produced": 0
-    },
-    {
-      "date": "2026-12-06",
-      "produced": 0
-    },
-    {
-      "date": "2026-12-07",
-      "produced": 0
-    },
-    {
-      "date": "2026-12-08",
-      "produced": 0
-    },
-    {
-      "date": "2026-12-09",
-      "produced": 0
-    },
-    {
-      "date": "2026-12-10",
-      "produced": 0
-    },
-    {
-      "date": "2026-12-11",
-      "produced": 0
-    },
-    {
-      "date": "2026-12-12",
-      "produced": 0
-    },
-    {
-      "date": "2026-12-13",
-      "produced": 0
-    },
-    {
-      "date": "2026-12-14",
-      "produced": 0
-    },
-    {
-      "date": "2026-12-15",
-      "produced": 0
-    },
-    {
-      "date": "2026-12-16",
-      "produced": 0
-    },
-    {
-      "date": "2026-12-17",
-      "produced": 0
-    }
-  ]
+  "rejectPct": 0.05,
+  "capturedAt": "2026-12-21T07:14:09-08:00",
+  "source": "live-mos",
+  "byDay": []
 }
