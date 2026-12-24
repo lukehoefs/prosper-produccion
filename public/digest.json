@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-23",
-  "weekday": "miércoles",
-  "titleDate": "miércoles 23 dic",
+  "date": "2026-12-24",
+  "weekday": "jueves",
+  "titleDate": "jueves 24 dic",
   "producedToday": 0,
   "machines": 1,
   "last7Total": 0,
@@ -19,7 +19,7 @@
   "blanksUnits": 0,
   "blanksOrders": 0,
   "rejectPct": 0.05,
-  "capturedAt": "2026-12-23T07:14:17-08:00",
+  "capturedAt": "2026-12-24T06:58:21-08:00",
   "source": "live-digest",
   "byDay": []
 }
