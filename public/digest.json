@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-29",
-  "weekday": "martes",
-  "titleDate": "martes 29 dic",
+  "date": "2026-12-30",
+  "weekday": "miércoles",
+  "titleDate": "miércoles 30 dic",
   "producedToday": 0,
   "machines": 1,
   "last7Total": 0,
@@ -18,8 +18,8 @@
   "next7Orders": 0,
   "blanksUnits": 0,
   "blanksOrders": 0,
-  "rejectPct": 0.05,
-  "capturedAt": "2026-12-29T07:05:00-08:00",
+  "rejectPct": 0.5,
+  "capturedAt": "2026-12-30T06:57:32-08:00",
   "source": "live-fallback",
   "byDay": []
 }
