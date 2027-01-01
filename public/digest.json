@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "weekday": "jueves",
+  "date": "2027-01-01",
+  "weekday": "viernes",
   "titleDate": "miércoles 30 dic",
   "producedToday": 0,
   "machines": 1,
@@ -19,7 +19,7 @@
   "blanksUnits": 0,
   "blanksOrders": 0,
   "rejectPct": 0.5,
-  "capturedAt": "2026-12-31T06:54:50-08:00",
+  "capturedAt": "2027-01-01T06:55:47-08:00",
   "source": "live-digest",
   "byDay": []
 }
